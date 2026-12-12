@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "BRB",
+    " C "
+  ],
+  "key": {
+    "C": {
+      "item": "create:cardboard"
+    },
+    "B": {
+      "item": "create:belt_connector"
+    },
+    "R": {
+      "item": "farmersdelight:rope"
+    }
+  },
+  "result": {
+    "id": "celebrationcontraptions:package_present",
+    "count": 1
+  }
+}
